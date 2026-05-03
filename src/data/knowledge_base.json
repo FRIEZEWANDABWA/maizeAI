@@ -1,0 +1,129 @@
+{
+  "Blight": {
+    "description": {
+      "en": "Northern Corn Leaf Blight (NCLB) is a fungal disease characterized by large, cigar-shaped necrotic lesions. It causes catastrophic yield loss if it infects the plant before the silking stage.",
+      "sw": "Ugonjwa wa Blight wa kaskazini ni ugonjwa wa fangasi unaojulikana na madoa makubwa ya kufa kwa seli yenye umbo la sigara. Husababisha hasara kubwa ya mazao ikiwa utaathiri mmea kabla ya hatua ya kukomaa."
+    },
+    "action": {
+      "en": "Scout the entire field immediately. If lesions are present on or above the ear leaf just prior to tasseling, apply fungicide within 5–7 days.",
+      "sw": "Kagua shamba lote haraka. Ikiwa madoa yanaonekana kwenye jani la sikio kabla ya maua, tumia dawa ya kuua fangasi ndani ya siku 5–7."
+    },
+    "prevention": {
+      "en": "Deep-till infected residue after harvest. Rotate crops with soybeans or non-host legumes for 1–2 seasons.",
+      "sw": "Lima udongo kwa kina baada ya mavuno ili kuzika mabaki. Zungusha mazao na soya au mikunde mingine kwa msimu 1–2."
+    },
+    "chemical": {
+      "en": "Pyraclostrobin, Azoxystrobin, or Propiconazole-based foliar fungicides.",
+      "sw": "Dawa za kunyunyizia zenye Pyraclostrobin, Azoxystrobin, au Propiconazole."
+    },
+    "causes": {
+      "en": "Exserohilum turcicum fungus; thrives in moderate temperatures (18–27°C) with heavy dew and frequent rain.",
+      "sw": "Kuvu ya Exserohilum turcicum; hustawi katika joto la wastani (18–27°C) pamoja na umande mzito na mvua za mara kwa mara."
+    },
+    "spread": {
+      "en": "Fast in heavy dew, frequent rain, and high humidity.",
+      "sw": "Huenea haraka katika umande mzito, mvua nyingi, na unyevu wa juu."
+    },
+    "cost": "KES 600–1,500 per acre",
+    "risk": {
+      "en": "Can cause up to 50% yield loss if it infects the ear leaf prior to tasseling.",
+      "sw": "Inaweza kusababisha hasara ya hadi 50% ya mavuno ikiwa itaathiri jani la sikio kabla ya maua."
+    }
+  },
+
+  "Common_Rust": {
+    "description": {
+      "en": "Common Rust is caused by the fungus Puccinia sorghi. It produces brick-red, raised pustules on the upper and lower leaf surfaces, draining the plant's carbohydrate reserves.",
+      "sw": "Kutu ya Kawaida husababishwa na kuvu ya Puccinia sorghi. Hutoa madoa mekundu-kahawia yaliyoinuka juu na chini ya jani, yanayodhoofisha akiba ya wanga ya mmea."
+    },
+    "action": {
+      "en": "Isolate and monitor. Apply a systemic Triazole or Strobilurin-based fungicide if the infection occurs early in the vegetative phases.",
+      "sw": "Tenga na ufuatilie. Tumia dawa ya Triazole au Strobilurin ikiwa maambukizi yametokea mapema katika hatua za ukuaji."
+    },
+    "prevention": {
+      "en": "Plant highly resistant commercial hybrids best suited for your region.",
+      "sw": "Panda mbegu za chotara zenye kinga bora zinazofaa kwa eneo lako."
+    },
+    "chemical": {
+      "en": "Azoxystrobin or Triazole-based systemic fungicides.",
+      "sw": "Dawa za mfumo kama Azoxystrobin au za msingi wa Triazole."
+    },
+    "causes": {
+      "en": "Puccinia sorghi fungus; spreads on cool, humid weather fronts (16–25°C).",
+      "sw": "Kuvu ya Puccinia sorghi; huenea katika hewa baridi yenye unyevu (16–25°C)."
+    },
+    "spread": {
+      "en": "Spores blow in on weather fronts; highly contagious in dense canopies.",
+      "sw": "Mbegu za kuvu husafirishwa na upepo; huenea haraka katika mashamba mnene."
+    },
+    "cost": "KES 400–900 per acre",
+    "risk": {
+      "en": "Usually moderate yield reduction (5–15%) but can be severe in young, susceptible varieties.",
+      "sw": "Kwa kawaida hupunguza mavuno kwa wastani (5–15%) lakini inaweza kuwa kali kwa aina changa zinazoshambuliwa."
+    }
+  },
+
+  "Gray_Leaf_Spot": {
+    "description": {
+      "en": "Gray Leaf Spot (GLS) is a major fungal threat thriving in high humidity. Recognizable by its tan, perfectly rectangular lesions restricted by the leaf veins.",
+      "sw": "Madoa ya Kijivu (GLS) ni tishio kubwa la fangasi linalostawishwa na unyevu wa juu. Yanajulikana kwa madoa ya rangi ya kahawia-kijivu yenye umbo la mstatili yaliyozuiwa na mishipa ya jani."
+    },
+    "action": {
+      "en": "Assess the lower canopy immediately. GLS starts from the ground up from previous crop residue. Apply strobilurin-based fungicide within 3–5 days.",
+      "sw": "Kagua sehemu ya chini ya mmea mara moja. GLS huanza kutoka ardhini kutoka kwa mabaki ya mazao ya awali. Tumia dawa ndani ya siku 3–5."
+    },
+    "prevention": {
+      "en": "Limit early season overhead irrigation to reduce canopy moisture. Till fields to bury residue after harvest.",
+      "sw": "Punguza umwagiliaji wa juu mwanzoni mwa msimu ili kupunguza unyevu. Lima mashamba ili kuzika mabaki baada ya mavuno."
+    },
+    "chemical": {
+      "en": "Pyraclostrobin (heavy strobilurin) is most effective. Apply preventatively if warm, overcast weather is forecast.",
+      "sw": "Pyraclostrobin (strobilurin kali) ndiyo yenye ufanisi zaidi. Tumia kwa kuzuia ikiwa hali ya hewa ya joto na mawingu inatarajiwa."
+    },
+    "causes": {
+      "en": "Cercospora zeae-maydis fungus; thrives at high temperatures (25–30°C) with prolonged leaf wetness.",
+      "sw": "Kuvu ya Cercospora zeae-maydis; hustawi katika halijoto ya juu (25–30°C) na unyevu wa majani unaodumu."
+    },
+    "spread": {
+      "en": "Starts from the ground up from infected residue. Rapidly climbs the canopy in overcast, warm conditions.",
+      "sw": "Huanza kutoka ardhini kutoka kwa mabaki yaliyoambukizwa. Hupanda haraka kwenye mmea katika hali ya joto na mawingu."
+    },
+    "cost": "KES 500–1,200 per acre",
+    "risk": {
+      "en": "Can reduce yield by up to 40% if untreated and it reaches the ear leaf.",
+      "sw": "Inaweza kupunguza mavuno hadi 40% ikiwa haitatibiwa na kufikia jani la sikio."
+    }
+  },
+
+  "Healthy": {
+    "description": {
+      "en": "The maize leaf exhibits optimal structural integrity, vibrant chlorophyll pigmentation, and no signs of vascular distress or pathogen activity.",
+      "sw": "Jani la mahindi linaonyesha muundo bora, rangi nzuri ya kijani (klorofili), na hakuna dalili za ugonjwa au shughuli ya vimelea."
+    },
+    "action": {
+      "en": "No action needed. The crop is thriving. Continue standard field scouting twice a week.",
+      "sw": "Hakuna hatua inayohitajika. Zao linastawi. Endelea na ukaguzi wa kawaida wa shamba mara mbili kwa wiki."
+    },
+    "prevention": {
+      "en": "Maintain balanced N-P-K fertilization and continue routine scouting. Withhold all preventative fungicides.",
+      "sw": "Dumisha uwiano wa mbolea ya N-P-K na endelea na ukaguzi wa kawaida. Acha dawa zote za kuzuia fangasi kwa sasa."
+    },
+    "chemical": {
+      "en": "No chemical intervention required. Redirect farm capital to soil health.",
+      "sw": "Hakuna dawa inayohitajika. Elekeza mtaji wa shamba kwa afya ya udongo."
+    },
+    "causes": {
+      "en": "Good genetics, proper nutrition, and a favorable growing environment.",
+      "sw": "Urithi mzuri wa mbegu, lishe bora, na mazingira mazuri ya ukuaji."
+    },
+    "spread": {
+      "en": "N/A",
+      "sw": "Haitumiki"
+    },
+    "cost": "KES 0 (Save fungicide capital)",
+    "risk": {
+      "en": "No risk detected.",
+      "sw": "Hakuna hatari iliyogunduliwa."
+    }
+  }
+}
