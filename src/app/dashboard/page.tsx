@@ -66,7 +66,7 @@ export default function Dashboard() {
         </div>
         
         <select 
-          className="bg-transparent border border-slate-300 dark:border-slate-700 rounded-full px-4 py-1 text-sm font-medium outline-none cursor-pointer"
+          className="bg-white dark:bg-slate-900 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-700 rounded-full px-4 py-1 text-sm font-medium outline-none cursor-pointer"
           value={lang}
           onChange={(e) => setLang(e.target.value as "en" | "sw")}
         >
