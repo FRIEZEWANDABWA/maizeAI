@@ -86,8 +86,8 @@ export default function Home() {
       formData.append("file", resizedBlob, file.name);
       formData.append("lang", lang);
 
-      const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://frieze-maizeguard-api.hf.space";
-      const res = await fetch(`${API_URL}/predict`, {
+      // Send to our secure Next.js Proxy instead of directly to Hugging Face
+      const res = await fetch(`/api/scan`, {
         method: "POST",
         body: formData,
       });
